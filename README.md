@@ -297,6 +297,7 @@ Hopefully this repo can serve as a source of inspiration for your portfolio!
 - [Bhavya Tomar](https://bhavya.dev)
 - [Bhupendra Singh](https://bhupi2508.netlify.app)
 - [Bhushan Borole](https://bhushan-borole.github.io)
+- [Bhushan Ladgaonkar](https://beeth73.github.io/10611/) [Computer Engineering Student | Offensive Security & Adversarial AI]
 - [Binay Shaw](https://binay-shaw.onrender.com) [Mobile Developer]
 - [Binyam Seyoum](https://binyam.io) [Devops & Cloud Solutions Engineer]
 - [Bipin M V](https://bipinmv.netlify.app)
